@@ -1,0 +1,12 @@
+#Animals
+Lion,L001,Leo,190.0,0
+Elephant,E001,Dan,1200.0,0
+Penguin,P001,Pen,30.0,0
+Lion,11,L1,250.0,0
+Elephant,21,E1,800.0,0
+Penguin,31,P1,300.0,0
+Owl,41,O1,80.0,0
+Lion,12,L2,500.0,0
+#Keepers
+K01,MOMO,Lion Elephant
+#Date 2025-10-30
